@@ -1,0 +1,11 @@
+main:
+- title: News
+  url: /#news
+- title: Publications
+  url: https://scholar.google.com/citations?user=GiGbT98AAAAJ&hl=zh-CN
+- title: Awards
+  url: /#awards
+- title: Open Source
+  url: /#opensource
+- title: Service
+  url: /#service

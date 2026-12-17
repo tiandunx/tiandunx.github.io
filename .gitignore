@@ -1,0 +1,24 @@
+# Generated site output and build caches
+_site/
+_site_preview/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.asset-cache/
+.jekyll-assets-cache/
+*.log
+
+# Local dependencies and development files
+node_modules/
+package-lock.json
+/vendor/
+.bundle/
+local/
+tmp/
+.vscode/
+.DS_Store
+
+# Rebuilt by the GitHub Actions workflow
+assets/js/main.min.js
+
+# Gemfile.lock is tracked for reproducible Ruby builds.

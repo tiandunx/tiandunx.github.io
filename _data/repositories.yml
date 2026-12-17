@@ -1,0 +1,15 @@
+- name: cider
+  owner: Mininglamp-AI
+  url: https://github.com/Mininglamp-AI/cider
+  stars: '362'
+  description: Efficient LLM inference and attention on Apple Silicon.
+- name: InfoBatch
+  owner: NUS-HPC-AI-Lab
+  url: https://github.com/NUS-HPC-AI-Lab/InfoBatch
+  stars: '351'
+  description: Lossless training acceleration with dynamic data pruning.
+- name: Mano-P
+  owner: Mininglamp-AI
+  url: https://github.com/Mininglamp-AI/Mano-P
+  stars: 2.9k
+  description: Open-source GUI agents for local inference on edge devices.
