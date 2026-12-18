@@ -3,7 +3,7 @@ site_theme: default
 title: About Me
 title_separator: '-'
 name: Shuo Wang
-description: Shuo Wang (汪硕), Principal Engineer at MiningLamp Technology. Efficient
+description: Shuo Wang, Principal Engineer at MiningLamp Technology. Efficient
   inference, multimodal models, embodied AI, and computer vision.
 url: https://tiandunx.github.io
 baseurl: ''
